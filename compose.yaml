@@ -2,7 +2,7 @@
 # dosyayı otomatik olarak çalıştırır (spring-boot-docker-compose).
 services:
   postgres:
-    image: 'postgres:18'
+    image: 'postgres:19'
     environment:
       - 'POSTGRES_DB=vurli'
       - 'POSTGRES_USER=vurli'
