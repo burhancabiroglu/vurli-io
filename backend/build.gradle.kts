@@ -1,9 +1,9 @@
 plugins {
 	java
-	id("org.springframework.boot") version "4.1.1"
+	id("org.springframework.boot") version "4.2.1"
 	id("io.spring.dependency-management") version "1.1.7"
 	// Load tests in src/gatling (M3); run with ./gradlew gatlingRun, never part of build.
-	id("io.gatling.gradle") version "3.16.0"
+	id("io.gatling.gradle") version "3.17.0"
 }
 
 group = "io.vurli"
@@ -35,13 +35,13 @@ dependencies {
 	implementation("org.flywaydb:flyway-database-postgresql")
 	implementation("com.github.ben-manes.caffeine:caffeine")
 	// In-memory rate limits (K42).
-	implementation("com.bucket4j:bucket4j_jdk17-core:8.21.0")
+	implementation("com.bucket4j:bucket4j_jdk17-core:8.23.0")
 	// Reads the DB-IP country database (MaxMind DB format) for click statistics (K44).
 	implementation("com.maxmind.db:maxmind-db:4.2.0")
 	// Argon2 password hashing in Spring Security needs BouncyCastle.
-	implementation("org.bouncycastle:bcprov-jdk18on:1.86")
+	implementation("org.bouncycastle:bcprov-jdk18on:1.87")
 	// QR codes; only the core encoder, images are drawn without AWT extras.
-	implementation("com.google.zxing:core:3.5.4")
+	implementation("com.google.zxing:core:3.6.0")
 	implementation("org.springframework.modulith:spring-modulith-starter-core")
 	implementation("org.thymeleaf.extras:thymeleaf-extras-springsecurity6")
 	developmentOnly("org.springframework.boot:spring-boot-docker-compose")
